@@ -1,6 +1,6 @@
 # Last.fm Chart Drops Pipeline
 
-[![Last.fm pipeline](https://github.com/Boiler82/lastfm-pipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/Boiler82/lastfm-pipeline/actions/workflows/pipeline.yml)
+![Status: paused](https://img.shields.io/badge/status-paused-lightgrey)
 
 > ⏸️ **Paused since 1 December 2026:** Last.fm made its API Pro-only. The pipeline, dbt docs and dashboard show data up to that date.
 
