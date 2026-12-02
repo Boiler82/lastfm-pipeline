@@ -2,6 +2,8 @@
 
 [![Last.fm pipeline](https://github.com/Boiler82/lastfm-pipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/Boiler82/lastfm-pipeline/actions/workflows/pipeline.yml)
 
+> ⏸️ **Paused since 1 December 2026:** Last.fm made its API Pro-only. The pipeline, dbt docs and dashboard show data up to that date.
+
 📘 **[dbt documentation & lineage graph](https://boiler82.github.io/lastfm-pipeline/)**: models, columns and tests, rebuilt after every run.
 
 A batch data pipeline that tracks the Last.fm global Top 50 and answers one question:
